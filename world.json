@@ -1,0 +1,25 @@
+{
+  "name": "Sunset Circuit",
+  "engine_version": 1,
+  "entry_map": "racing",
+  "max_players": 4,
+  "files": [
+    "hud.json",
+    "models/asphalt.json",
+    "models/curb.json",
+    "models/finish.json",
+    "models/gate.json",
+    "models/infield.json",
+    "models/kart0.json",
+    "models/kart1.json",
+    "models/kart2.json",
+    "models/kart3.json",
+    "prefabs/island.json",
+    "scripts/server.luau",
+    "vehicle_bases/road.json",
+    "vehicles/kart0.json",
+    "vehicles/kart1.json",
+    "vehicles/kart2.json",
+    "vehicles/kart3.json"
+  ]
+}

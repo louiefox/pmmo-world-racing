@@ -1,0 +1,191 @@
+{
+  "field_limit": 24,
+  "ground_color": "698750",
+  "sky_color": "336c9b",
+  "horizon_color": "f2d6a4",
+  "generator": "flat",
+  "player_spawns": [
+    [
+      18,
+      4
+    ],
+    [
+      18,
+      8
+    ],
+    [
+      18,
+      12
+    ],
+    [
+      18,
+      16
+    ]
+  ],
+  "objects": [
+    {
+      "prefab": "island",
+      "x": 0,
+      "z": 0
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "kart0",
+      "kind": "kart0",
+      "x": 15.4,
+      "z": 5,
+      "yaw": 0
+    },
+    {
+      "id": "kart1",
+      "kind": "kart1",
+      "x": 20.6,
+      "z": 5,
+      "yaw": 0
+    },
+    {
+      "id": "kart2",
+      "kind": "kart2",
+      "x": 15.4,
+      "z": 12,
+      "yaw": 0
+    },
+    {
+      "id": "kart3",
+      "kind": "kart3",
+      "x": 20.6,
+      "z": 12,
+      "yaw": 0
+    }
+  ],
+  "decorations": [
+    {
+      "visual": "asphalt",
+      "x": 18,
+      "z": -12,
+      "yaw": 0
+    },
+    {
+      "visual": "asphalt",
+      "x": 18,
+      "z": 12,
+      "yaw": 0
+    },
+    {
+      "visual": "gate",
+      "x": 18,
+      "z": 0,
+      "yaw": 0
+    },
+    {
+      "visual": "curb",
+      "x": 12,
+      "z": 0,
+      "yaw": 0
+    },
+    {
+      "visual": "asphalt",
+      "x": -12,
+      "z": -18,
+      "yaw": 1.5708
+    },
+    {
+      "visual": "asphalt",
+      "x": 12,
+      "z": -18,
+      "yaw": 1.5708
+    },
+    {
+      "visual": "gate",
+      "x": 0,
+      "z": -18,
+      "yaw": 1.5708
+    },
+    {
+      "visual": "curb",
+      "x": 0,
+      "z": -12,
+      "yaw": 1.5708
+    },
+    {
+      "visual": "asphalt",
+      "x": -18,
+      "z": 12,
+      "yaw": 3.1416
+    },
+    {
+      "visual": "asphalt",
+      "x": -18,
+      "z": -12,
+      "yaw": 3.1416
+    },
+    {
+      "visual": "gate",
+      "x": -18,
+      "z": 0,
+      "yaw": 3.1416
+    },
+    {
+      "visual": "curb",
+      "x": -12,
+      "z": 0,
+      "yaw": 3.1416
+    },
+    {
+      "visual": "asphalt",
+      "x": 12,
+      "z": 18,
+      "yaw": 4.7124
+    },
+    {
+      "visual": "asphalt",
+      "x": -12,
+      "z": 18,
+      "yaw": 4.7124
+    },
+    {
+      "visual": "gate",
+      "x": 0,
+      "z": 18,
+      "yaw": 4.7124
+    },
+    {
+      "visual": "curb",
+      "x": 0,
+      "z": 12,
+      "yaw": 4.7124
+    },
+    {
+      "visual": "finish",
+      "x": 18,
+      "z": 0
+    }
+  ],
+  "zones": {
+    "start": [
+      12,
+      -1,
+      24,
+      1
+    ],
+    "north": [
+      -1,
+      -24,
+      1,
+      -12
+    ],
+    "west": [
+      -24,
+      -1,
+      -12,
+      1
+    ],
+    "south": [
+      -1,
+      12,
+      1,
+      24
+    ]
+  }
+}

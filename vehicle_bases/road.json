@@ -1,0 +1,23 @@
+{
+  "model": "kart0",
+  "boarding_reach": 3.6,
+  "exit_offset": 2.3,
+  "parked_radius": 1.85,
+  "hull_pivot": 0,
+  "hull_height": 1.36,
+  "hull_half_width": 1,
+  "hull_front": 1.78,
+  "hull_back": 1.78,
+  "boundary_margin": 1.55,
+  "landing_clearance": 1.5,
+  "obstacle_height": 2,
+  "drive": {
+    "speed": 23,
+    "reverse": 7,
+    "acceleration": 12,
+    "brake": 19,
+    "coast": 3,
+    "steering": 2.35,
+    "grip": 16
+  }
+}

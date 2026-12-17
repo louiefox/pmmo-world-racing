@@ -1,0 +1,10 @@
+{
+  "model": "wall",
+  "player_radius": 0.18,
+  "visual": "infield",
+  "size": [
+    23.6,
+    0.42,
+    23.6
+  ]
+}

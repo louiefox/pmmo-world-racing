@@ -1,0 +1,7 @@
+{
+  "base": "road",
+  "name": "Azure GT",
+  "overrides": {
+    "model": "kart1"
+  }
+}

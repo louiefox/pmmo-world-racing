@@ -1,0 +1,7 @@
+{
+  "base": "road",
+  "name": "Mint GT",
+  "overrides": {
+    "model": "kart3"
+  }
+}

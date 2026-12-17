@@ -1,0 +1,7 @@
+{
+  "base": "road",
+  "name": "Saffron GT",
+  "overrides": {
+    "model": "kart2"
+  }
+}
