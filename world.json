@@ -30,6 +30,7 @@
     "prefabs/island.json",
     "scripts/client/timing.luau",
     "scripts/server/laps.luau",
+    "scripts/server/respawn.luau",
     "vehicle_bases/helicopter.json",
     "vehicle_bases/road.json",
     "vehicles/kart0.json",
