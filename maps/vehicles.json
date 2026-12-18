@@ -3,6 +3,20 @@
   "ground_color": "698750",
   "sky_color": "336c9b",
   "horizon_color": "f2d6a4",
+  "sound_sets": {
+    "kart0": ["scarlet_gt"],
+    "kart1": ["azure_gt"],
+    "kart2": ["saffron_gt"],
+    "kart3": ["mint_gt"],
+    "kart0:skid": ["tire_skid"],
+    "kart1:skid": ["tire_skid"],
+    "kart2:skid": ["tire_skid"],
+    "kart3:skid": ["tire_skid"],
+    "scout_helicopter": ["scout_rotor"],
+    "utility_helicopter": ["utility_rotor"],
+    "scout_helicopter:land": ["skid_touchdown"],
+    "utility_helicopter:land": ["skid_touchdown"]
+  },
   "player_spawns": [
     [
       18,
