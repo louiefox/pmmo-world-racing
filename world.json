@@ -1,11 +1,13 @@
 {
-  "name": "Sunset Circuit",
+  "name": "Vehicles",
   "engine_version": 1,
-  "entry_map": "racing",
-  "max_players": 4,
+  "entry_map": "vehicles",
+  "max_players": 8,
   "files": [
     "hud.json",
+    "models/apron.json",
     "models/asphalt.json",
+    "models/beacon.json",
     "models/curb.json",
     "models/finish.json",
     "models/gate.json",
@@ -14,13 +16,19 @@
     "models/kart1.json",
     "models/kart2.json",
     "models/kart3.json",
+    "models/landing_pad.json",
+    "models/scout_helicopter.json",
+    "models/utility_helicopter.json",
     "prefabs/island.json",
-    "scripts/server/laps.luau",
     "scripts/client/timing.luau",
+    "scripts/server/laps.luau",
+    "vehicle_bases/helicopter.json",
     "vehicle_bases/road.json",
     "vehicles/kart0.json",
     "vehicles/kart1.json",
     "vehicles/kart2.json",
-    "vehicles/kart3.json"
+    "vehicles/kart3.json",
+    "vehicles/scout_helicopter.json",
+    "vehicles/utility_helicopter.json"
   ]
 }

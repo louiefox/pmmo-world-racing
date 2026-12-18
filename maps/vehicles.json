@@ -1,5 +1,5 @@
 {
-  "field_limit": 24,
+  "field_limit": 120,
   "ground_color": "698750",
   "sky_color": "336c9b",
   "horizon_color": "f2d6a4",
@@ -7,19 +7,35 @@
   "player_spawns": [
     [
       18,
-      4
-    ],
-    [
-      18,
-      8
+      5
     ],
     [
       18,
       12
     ],
     [
-      18,
+      23,
+      5
+    ],
+    [
+      23,
+      12
+    ],
+    [
+      31.5,
+      -14
+    ],
+    [
+      31.5,
+      1
+    ],
+    [
+      31.5,
       16
+    ],
+    [
+      31.5,
+      31
     ]
   ],
   "objects": [
@@ -57,6 +73,34 @@
       "x": 20.6,
       "z": 12,
       "yaw": 0
+    },
+    {
+      "id": "scout0",
+      "kind": "scout_helicopter",
+      "x": 31.5,
+      "z": -16.5,
+      "yaw": -1.5708
+    },
+    {
+      "id": "utility0",
+      "kind": "utility_helicopter",
+      "x": 31.5,
+      "z": -1.5,
+      "yaw": -1.5708
+    },
+    {
+      "id": "scout1",
+      "kind": "scout_helicopter",
+      "x": 31.5,
+      "z": 13.5,
+      "yaw": -1.5708
+    },
+    {
+      "id": "utility1",
+      "kind": "utility_helicopter",
+      "x": 31.5,
+      "z": 28.5,
+      "yaw": -1.5708
     }
   ],
   "decorations": [
@@ -160,9 +204,99 @@
       "visual": "finish",
       "x": 18,
       "z": 0
+    },
+    {
+      "visual": "apron",
+      "x": 31.5,
+      "z": -9,
+      "yaw": 1.5708
+    },
+    {
+      "visual": "apron",
+      "x": 31.5,
+      "z": 21,
+      "yaw": 1.5708
+    },
+    {
+      "visual": "landing_pad",
+      "x": 31.5,
+      "z": -16.5,
+      "yaw": 0
+    },
+    {
+      "visual": "landing_pad",
+      "x": 31.5,
+      "z": -1.5,
+      "yaw": 0
+    },
+    {
+      "visual": "landing_pad",
+      "x": 31.5,
+      "z": 13.5,
+      "yaw": 0
+    },
+    {
+      "visual": "landing_pad",
+      "x": 31.5,
+      "z": 28.5,
+      "yaw": 0
+    },
+    {
+      "visual": "landing_pad",
+      "x": -105,
+      "z": -92,
+      "yaw": 0
+    },
+    {
+      "visual": "landing_pad",
+      "x": -105,
+      "z": 90,
+      "yaw": 0
+    },
+    {
+      "visual": "landing_pad",
+      "x": 105,
+      "z": -92,
+      "yaw": 0
+    },
+    {
+      "visual": "landing_pad",
+      "x": 105,
+      "z": 90,
+      "yaw": 0
+    },
+    {
+      "visual": "beacon",
+      "x": -111,
+      "z": -92,
+      "yaw": 0
+    },
+    {
+      "visual": "beacon",
+      "x": -111,
+      "z": 90,
+      "yaw": 0
+    },
+    {
+      "visual": "beacon",
+      "x": 111,
+      "z": -92,
+      "yaw": 0
+    },
+    {
+      "visual": "beacon",
+      "x": 111,
+      "z": 90,
+      "yaw": 0
     }
   ],
   "zones": {
+    "circuit": [
+      -24,
+      -24,
+      24,
+      24
+    ],
     "start": [
       12,
       -1,

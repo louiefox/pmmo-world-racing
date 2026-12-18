@@ -1,6 +1,12 @@
 local gates = {"start", "north", "west", "south"}
 local drivers = {}
 
+hook.Add("Start", "Trial.sign", function()
+    local sign = ecs.find("circuit") or ecs.spawn("circuit")
+    sign:set("Position", {x = 18, z = 0})
+    sign:set("Sign", {title = "TIME TRIAL", height = 4.8})
+end)
+
 local function seconds(ticks)
     return math.floor(ticks * 100 / HZ) / 100
 end
@@ -10,9 +16,9 @@ hook.Add("Step", "Trial.gates", function(tick, players, world)
     for _, player in ipairs(players) do
         local car = drivers[player.id] or {gate = 1, laps = 0}
         present[player.id] = car
-        if not player.seated then
+        if not player.seated or not player.zones.circuit then
             car.start, car.gate = nil, 1
-            player.view = {driving = false}
+            player.view = {driving = player.seated}
         else
             if player.zones[gates[car.gate]] then
                 if car.gate == 1 then
