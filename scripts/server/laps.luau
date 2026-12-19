@@ -12,15 +12,14 @@ local function seconds(ticks)
 end
 
 hook.Add("Step", "Trial.gates", function(tick, players, world)
-    local present = {}
     for _, player in ipairs(players) do
         local car = drivers[player.id] or {gate = 1, laps = 0}
-        present[player.id] = car
-        if not player.seated or not player.zones.circuit then
+        drivers[player.id] = car
+        if not player.seated or not player:inside("circuit") then
             car.start, car.gate = nil, 1
             player.view = {driving = player.seated}
         else
-            if player.zones[gates[car.gate]] then
+            if player:inside(gates[car.gate]) then
                 if car.gate == 1 then
                     if car.start then
                         local lap = tick - car.start
@@ -40,7 +39,10 @@ hook.Add("Step", "Trial.gates", function(tick, players, world)
             }
         end
     end
-    drivers = present
+end)
+
+hook.Add("Leave", "Trial.leave", function(id)
+    drivers[id] = nil
 end)
 
 local function syncBest(player)
@@ -58,7 +60,11 @@ local function syncBest(player)
 end
 
 hook.Add("Join", "Trial.load", syncBest)
+hook.Add("ProfileReady", "Trial.load", syncBest)
 hook.Add("Tick", "Trial.sync", syncBest)
-hook.Add("ZoneEnter", "Trial.finish", function(player, zone)
-    if zone == "start" then syncBest(player) end
+hook.Add("TriggerEnter", "Trial.finish", function(id, other)
+    if id == "start" and other.kind == "vehicle" then
+        local player = other:player()
+        if player then syncBest(player) end
+    end
 end)

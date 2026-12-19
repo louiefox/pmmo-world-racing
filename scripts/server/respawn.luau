@@ -1,15 +1,32 @@
-local waiting = {}
-
-ecs.system({"Vehicle"}, function(vehicle)
-    local vacant = vehicle:get("Vehicle").vacant_seconds
-    if vacant and vacant >= 30 then
+local function returnVehicle(id)
+    local vehicle = ecs.find(id)
+    if vehicle then
+        if vehicle:get("Vehicle").pilot then return end
         vehicle:despawn()
-        if not ecs.spawn(vehicle.id) then waiting[vehicle.id] = true end
     end
-end, 0.1)
+    if not ecs.spawn(id) then world.after(id, 1, returnVehicle) end
+end
 
-hook.Add("Update", "Vehicles.retryBlockedSpawns", function()
-    for id in pairs(waiting) do
-        if ecs.find(id) or ecs.spawn(id) then waiting[id] = nil end
+local function schedule(vehicle)
+    local empty = vehicle:get("Vehicle").vacant_seconds
+    if empty then world.after(vehicle.id, math.max(1 / HZ, 30 - empty), returnVehicle) end
+end
+
+hook.Add("Start", "Vehicles.resume", function()
+    for _, vehicle in ipairs(ecs.query({"Vehicle"})) do schedule(vehicle) end
+end)
+
+hook.Add("VehicleEnter", "Vehicles.cancel", function(_, id)
+    world.cancel("vehicle:" .. id)
+end)
+
+hook.Add("VehicleExit", "Vehicles.park", function(_, id)
+    local vehicle = ecs.find("vehicle:" .. id)
+    if vehicle then schedule(vehicle) end
+end)
+
+hook.Add("Leave", "Vehicles.disconnect", function(id)
+    for _, vehicle in ipairs(ecs.query({"Vehicle"})) do
+        if vehicle:get("Vehicle").pilot == id then world.after(vehicle.id, 30, returnVehicle) end
     end
 end)
